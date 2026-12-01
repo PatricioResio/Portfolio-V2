@@ -1,15 +1,15 @@
 ---
 title: "Trashumar Ediciones"
-summary: "Plataforma web para una editorial independiente: autenticación, perfiles, catálogo editorial, proyectos y herramientas para su comunidad."
-role: "Diseño y desarrollo frontend"
+summary: "Web platform for an independent publisher, featuring authentication, user profiles, an editorial catalog, projects and community tools."
+role: "Frontend design and development"
 year: "2023"
 status: "launching"
 stack: ["React", "Vite", "Firebase", "Material UI", "Formik", "Leaflet", "Swiper"]
 order: 2
 links:
-  - { label: "Código", url: "https://github.com/PatricioResio/TrashumarEdiciones" }
+  - { label: "Code", url: "https://github.com/PatricioResio/TrashumarEdiciones" }
 cover: "../../../assets/trashumar.webp"
-coverAlt: "Página de inicio de Trashumar Ediciones con un carrusel sobre un bosque de eucaliptos"
+coverAlt: "Trashumar Ediciones homepage with a carousel featuring a eucalyptus forest"
 ---
 
 ## Contexto

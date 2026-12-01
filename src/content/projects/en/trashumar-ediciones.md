@@ -1,4 +1,6 @@
 ---
+
+---
 title: "Trashumar Ediciones"
 summary: "Web platform for an independent publisher, featuring authentication, user profiles, an editorial catalog, projects and community tools."
 role: "Frontend design and development"
@@ -10,6 +12,8 @@ links:
   - { label: "Code", url: "https://github.com/PatricioResio/TrashumarEdiciones" }
 cover: "../../../assets/trashumar.webp"
 coverAlt: "Trashumar Ediciones homepage with a carousel featuring a eucalyptus forest"
+---
+
 ---
 
 ## Context
