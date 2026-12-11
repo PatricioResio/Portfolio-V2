@@ -24,7 +24,7 @@ const projects = (await getCollection("projects", (p) => p.id.startsWith(`${lang
 <Base lang={lang}>
   <Hero lang={lang} />
 
-  <Section id="projects" number={t.projects.number} title={t.projects.title}>
+  <Section id="projects" title={t.projects.title}>
     <p class="lede intro">{t.projects.intro}</p>
     <ul class="projects">
       {projects.map((p) => (
@@ -33,7 +33,7 @@ const projects = (await getCollection("projects", (p) => p.id.startsWith(`${lang
     </ul>
   </Section>
 
-  <Section id="experience" number={t.experience.number} title={t.experience.title}>
+  <Section id="experience" title={t.experience.title}>
     <ol class="timeline">
       {t.experience.items.map((item) => (
         <li class="reveal">
@@ -41,16 +41,27 @@ const projects = (await getCollection("projects", (p) => p.id.startsWith(`${lang
           <div>
             <h3>{item.role}</h3>
             <p class="org">{item.org}</p>
-            <ul class="points">
-              {item.points.map((pt) => <li>{pt}</li>)}
-            </ul>
+    {"summary" in item && <p class="summary">{item.summary}</p>}
+    <ul class="points">
+      {item.points.map((pt) => <li>{pt}</li>)}
+    </ul>
+    {"stack" in item && <p class="tags">{item.stack.join(" · ")}</p>}
+    {"links" in item && (
+      <p class="item-links">
+        {item.links.map((l) => (
+           <a class="link" href={l.url} target="_blank" rel="noopener">
+            {l.label} <span aria-hidden="true">↗</span>
+            </a>
+    ))}
+  </p>
+)}
           </div>
         </li>
       ))}
     </ol>
   </Section>
 
-  <Section id="stack" number={t.stack.number} title={t.stack.title}>
+  <Section id="stack"  title={t.stack.title}>
     <dl class="stack">
       {t.stack.groups.map((g) => (
         <div class="reveal">
@@ -61,7 +72,7 @@ const projects = (await getCollection("projects", (p) => p.id.startsWith(`${lang
     </dl>
   </Section>
 
-  <Section id="education" number={t.education.number} title={t.education.title}>
+  <Section id="education"  title={t.education.title}>
     <ol class="timeline">
       {t.education.items.map((item) => (
         <li class="reveal">
@@ -84,7 +95,7 @@ const projects = (await getCollection("projects", (p) => p.id.startsWith(`${lang
     </div>
   </Section>
 
-  <Section id="contact" number={t.contact.number} title={t.contact.title}>
+  <Section id="contact"  title={t.contact.title}>
     <p class="lede">{t.contact.lede}</p>
     <p class="mail reveal"><a class="link" href={`mailto:${socials.email}`}>{socials.email}</a></p>
 
@@ -118,6 +129,9 @@ const projects = (await getCollection("projects", (p) => p.id.startsWith(`${lang
   .timeline h3 { font-size: var(--step-1); }
   .period { font-size: var(--step--1); letter-spacing: 0.04em; }
   .org { color: var(--muted); margin-top: 0.25rem; }
+  .summary { margin-top: var(--space-2); max-width: 60ch; }
+  .tags { margin-top: var(--space-2); font-size: var(--step--1); color: var(--muted); }
+  .item-links { margin-top: var(--space-2); display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; font-size: 0.95rem; font-weight: 500; }
   .points { margin-top: var(--space-2); display: grid; gap: 0.4rem; max-width: 60ch; }
   .points li { padding-inline-start: 1.1rem; position: relative; }
   .points li::before { content: "—"; position: absolute; inset-inline-start: 0; color: var(--accent); }

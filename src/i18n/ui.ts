@@ -28,7 +28,10 @@ export const ui = {
       cv: "Ver CV",
       contact: "Escribime",
       proof: [
-        { value: "4", label: "idiomas en un mismo sitio, en mi último proyecto" },
+        {
+          value: "4",
+          label: "idiomas en un mismo sitio, en mi último proyecto",
+        },
         { value: "C1", label: "inglés, certificado por EF SET" },
         { value: "0 KB", label: "de JavaScript en esta página" },
       ],
@@ -60,6 +63,38 @@ export const ui = {
             "Desarrollo de una experiencia web en cuatro idiomas.",
           ],
         },
+        {
+          period: "diciembre 2026",
+          role: "Desarrollador Frontend (freelance)",
+          org: "Portfolio web para Ramiro Mouro",
+          summary:
+            "Diseñé y desarrollé desde cero el portfolio de Ramiro Mouro, Software & Game Developer Trainee, para presentar su perfil, su formación y sus proyectos. Estética oscura con detalles en rojo, responsive y con animaciones fluidas.",
+          points: [
+            "Página individual para cada uno de sus 5 videojuegos: galería de clips, rol desempeñado, problema, solución y botón de descarga.",
+            "Optimicé la carga: 11 GIFs de 1,7 a 12,6 MB cada uno (unos 68 MB en total) pasaron a videos mp4 en loop de ~1,5 MB en total, con carga lazy (IntersectionObserver).",
+            "Separé el contenido del código: textos, proyectos y links se editan desde un único archivo de datos, sin tocar componentes.",
+            "Animaciones de scroll y hover que respetan prefers-reduced-motion.",
+            "Contacto sin depender de mailto: botón que copia el mail con feedback visual, acceso directo a Gmail y descarga de CV. Integré además su certificado de inglés (EF SET) con enlace de verificación.",
+            "Gestioné el proyecto con Git y GitHub (ramas, merges y conflictos), redacté el README y lo publiqué en Netlify con redirecciones para SPA.",
+            "Trabajé en ciclos cortos de feedback con el cliente: ancho de la vista en desktop, destacado del proyecto principal y botones de contacto.",
+          ],
+          stack: [
+            "React 18",
+            "Vite",
+            "React Router (HashRouter)",
+            "CSS puro",
+            "Git/GitHub",
+            "Netlify",
+          ],
+          links: [
+            { label: "Ver sitio", url: "https://ramiro-mouro.netlify.app/" },
+            {
+              label: "Código",
+              url: "https://github.com/Rarx7/Portfolio-Ramiro-Mouro",
+            },
+          ],
+        },
+
         {
           period: "mayo – junio 2024",
           role: "Colaborador Frontend",
@@ -94,10 +129,24 @@ export const ui = {
       number: "03",
       title: "Stack",
       groups: [
-        { label: "Frontend", items: ["JavaScript", "TypeScript", "React", "HTML5", "CSS3"] },
-        { label: "UI y estilos", items: ["Tailwind CSS", "Material UI", "Bootstrap", "Sass"] },
+        {
+          label: "Frontend",
+          items: ["JavaScript", "TypeScript", "React", "HTML5", "CSS3"],
+        },
+        {
+          label: "UI y estilos",
+          items: ["Tailwind CSS", "Material UI", "Bootstrap", "Sass"],
+        },
         { label: "Herramientas", items: ["Git", "GitHub", "Vite", "npm"] },
-        { label: "Servicios y datos", items: ["Firebase", "Firestore", "Firebase Authentication", "Firebase Storage"] },
+        {
+          label: "Servicios y datos",
+          items: [
+            "Firebase",
+            "Firestore",
+            "Firebase Authentication",
+            "Firebase Storage",
+          ],
+        },
         { label: "En aprendizaje", items: ["Backend"] },
       ],
     },
@@ -105,9 +154,22 @@ export const ui = {
       number: "04",
       title: "Educación",
       items: [
-        { period: "Desde 2026", name: "Universidad Nacional de Lanús (UNLa)", detail: "Licenciatura en Sistemas", inProgress: "En curso" },
-        { period: "2022 – 2023", name: "Coderhouse", detail: "Formación en Desarrollo Web, JavaScript y React" },
-        { period: "2008 – 2013", name: "E.E.T. N.º 2 de Lomas de Zamora", detail: "Bachiller técnico con orientación en redes y programación" },
+        {
+          period: "Desde 2026",
+          name: "Universidad Nacional de Lanús (UNLa)",
+          detail: "Licenciatura en Sistemas",
+          inProgress: "En curso",
+        },
+        {
+          period: "2022 – 2023",
+          name: "Coderhouse",
+          detail: "Formación en Desarrollo Web, JavaScript y React",
+        },
+        {
+          period: "2008 – 2013",
+          name: "E.E.T. N.º 2 de Lomas de Zamora",
+          detail: "Bachiller técnico con orientación en redes y programación",
+        },
       ],
       languagesTitle: "Idiomas",
       languages: [
@@ -164,7 +226,10 @@ export const ui = {
       cv: "View CV",
       contact: "Get in touch",
       proof: [
-        { value: "4", label: "languages in a single site, in my latest project" },
+        {
+          value: "4",
+          label: "languages in a single site, in my latest project",
+        },
         { value: "C1", label: "English, EF SET certified" },
         { value: "0 KB", label: "of JavaScript on this page" },
       ],
@@ -194,6 +259,37 @@ export const ui = {
             "Built a mobile-first landing page for an inn in Salta, Argentina.",
             "Implemented a gallery, room views, availability and contact features.",
             "Delivered the website in four languages.",
+          ],
+        },
+        {
+          period: "December 2026",
+          role: "Frontend Developer (freelance)",
+          org: "Web portfolio for Ramiro Mouro",
+          summary:
+            "I designed and built from scratch the portfolio of Ramiro Mouro, Software & Game Developer Trainee, to present his profile, education and projects. Dark look with red accents, responsive and with smooth animations.",
+          points: [
+            "Built an individual page for each of his 5 games: clip gallery, role played, problem, solution and download button.",
+            "Optimized loading: 11 GIFs of 1.7 to 12.6 MB each (about 68 MB in total) became looping mp4 videos of ~1.5 MB in total, lazy-loaded with IntersectionObserver.",
+            "Separated content from code: texts, projects and links are edited from a single data file, without touching components.",
+            "Scroll and hover animations that respect prefers-reduced-motion.",
+            "Contact without relying on mailto: a button that copies the email with visual feedback, a direct Gmail shortcut and CV downloads. Also added his English certificate (EF SET) with a verification link.",
+            "Managed the project with Git and GitHub (branches, merges and conflicts), wrote the README and deployed it on Netlify with SPA redirects.",
+            "Worked in short feedback cycles with the client: desktop view width, featuring the main project and contact buttons.",
+          ],
+          stack: [
+            "React 18",
+            "Vite",
+            "React Router (HashRouter)",
+            "Plain CSS",
+            "Git/GitHub",
+            "Netlify",
+          ],
+          links: [
+            { label: "Live site", url: "https://ramiro-mouro.netlify.app/" },
+            {
+              label: "Code",
+              url: "https://github.com/Rarx7/Portfolio-Ramiro-Mouro",
+            },
           ],
         },
         {
@@ -230,10 +326,24 @@ export const ui = {
       number: "03",
       title: "Stack",
       groups: [
-        { label: "Frontend", items: ["JavaScript", "TypeScript", "React", "HTML5", "CSS3"] },
-        { label: "UI & styling", items: ["Tailwind CSS", "Material UI", "Bootstrap", "Sass"] },
+        {
+          label: "Frontend",
+          items: ["JavaScript", "TypeScript", "React", "HTML5", "CSS3"],
+        },
+        {
+          label: "UI & styling",
+          items: ["Tailwind CSS", "Material UI", "Bootstrap", "Sass"],
+        },
         { label: "Tools", items: ["Git", "GitHub", "Vite", "npm"] },
-        { label: "Services & data", items: ["Firebase", "Firestore", "Firebase Authentication", "Firebase Storage"] },
+        {
+          label: "Services & data",
+          items: [
+            "Firebase",
+            "Firestore",
+            "Firebase Authentication",
+            "Firebase Storage",
+          ],
+        },
         { label: "Currently learning", items: ["Backend"] },
       ],
     },
@@ -241,9 +351,23 @@ export const ui = {
       number: "04",
       title: "Education",
       items: [
-        { period: "Since 2026", name: "Universidad Nacional de Lanús (UNLa)", detail: "Bachelor's degree in Systems (Licenciatura en Sistemas)", inProgress: "In progress" },
-        { period: "2022 – 2023", name: "Coderhouse", detail: "Web Development, JavaScript and React training" },
-        { period: "2008 – 2013", name: "E.E.T. N.º 2 de Lomas de Zamora", detail: "Technical high school diploma, networking and programming track" },
+        {
+          period: "Since 2026",
+          name: "Universidad Nacional de Lanús (UNLa)",
+          detail: "Bachelor's degree in Systems (Licenciatura en Sistemas)",
+          inProgress: "In progress",
+        },
+        {
+          period: "2022 – 2023",
+          name: "Coderhouse",
+          detail: "Web Development, JavaScript and React training",
+        },
+        {
+          period: "2008 – 2013",
+          name: "E.E.T. N.º 2 de Lomas de Zamora",
+          detail:
+            "Technical high school diploma, networking and programming track",
+        },
       ],
       languagesTitle: "Languages",
       languages: [
