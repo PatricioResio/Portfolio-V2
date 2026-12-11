@@ -17,8 +17,6 @@ order: 1.5
 links:
   - { label: "Ver sitio", url: "https://ramiro-mouro.netlify.app/" }
   - { label: "Código", url: "https://github.com/Rarx7/Portfolio-Ramiro-Mouro" }
-    cover: "../../../assets/lighthouse-ramiro.png"
-   coverAlt: "Captura de Lighthouse del sitio de Ramiro Mouro con 98 puntos en rendimiento"
 ---
 
 ## Contexto

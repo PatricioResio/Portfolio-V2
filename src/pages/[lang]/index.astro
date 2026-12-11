@@ -61,7 +61,7 @@ const projects = (await getCollection("projects", (p) => p.id.startsWith(`${lang
     </ol>
   </Section>
 
-  <Section id="stack"  title={t.stack.title}>
+  <Section id="stack" title={t.stack.title}>
     <dl class="stack">
       {t.stack.groups.map((g) => (
         <div class="reveal">
@@ -72,7 +72,7 @@ const projects = (await getCollection("projects", (p) => p.id.startsWith(`${lang
     </dl>
   </Section>
 
-  <Section id="education"  title={t.education.title}>
+  <Section id="education" title={t.education.title}>
     <ol class="timeline">
       {t.education.items.map((item) => (
         <li class="reveal">
@@ -95,7 +95,7 @@ const projects = (await getCollection("projects", (p) => p.id.startsWith(`${lang
     </div>
   </Section>
 
-  <Section id="contact"  title={t.contact.title}>
+  <Section id="contact" title={t.contact.title}>
     <p class="lede">{t.contact.lede}</p>
     <p class="mail reveal"><a class="link" href={`mailto:${socials.email}`}>{socials.email}</a></p>
 
